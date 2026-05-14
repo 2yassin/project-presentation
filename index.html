@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Albakkor - مصمم ويب Front-End | أطور تجارب ويب حديثة وسريعة">
+    <meta name="keywords" content="مصمم ويب, front-end, Albakkor, portfolio, HTML, CSS, JavaScript">
+    <meta name="author" content="Albakkor">
+
+    <meta property="og:title" content="Albakkor | مصمم ويب Front-End">
+    <meta property="og:description" content="أطور تجارب ويب حديثة وسريعة">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200">
+    <meta property="og:type" content="website">
+
+    <title>Albakkor | مصمم ويب Front-End</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <span>Albakkor</span>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">الرئيسية</a></li>
+                    <li><a href="#skills">المهارات</a></li>
+                    <li><a href="#projects">المشاريع</a></li>
+                    <li><a href="#testimonials">شهادات</a></li>
+                    <li><a href="#contact">اتصل</a></li>
+                </ul>
+
+                <div class="side-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-codepen"></i></a>
+                </div>
+
+                <label for="menu-checkbox" class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <input type="checkbox" id="menu-checkbox">
+   
+    <div class="side-menu">
+        <div class="logooooooo">
+            <span style="display: block; text-align: center;">Albakkor</span>
+        </div>
+        <ul>
+            <li><a href="#home" onclick="document.getElementById('menu-checkbox').checked = false">الرئيسية</a></li>
+            <li><a href="#skills" onclick="document.getElementById('menu-checkbox').checked = false">المهارات</a></li>
+            <li><a href="#projects" onclick="document.getElementById('menu-checkbox').checked = false">المشاريع</a></li>
+            <li><a href="#testimonials" onclick="document.getElementById('menu-checkbox').checked = false">شهادات</a>
+            </li>
+            <li><a href="#contact" onclick="document.getElementById('menu-checkbox').checked = false">اتصل</a></li>
+        </ul>
+   
+    </div>
+    <label for="menu-checkbox" class="menu-overlay"></label>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1 class="glitch">Albakkor</h1>
+            <p class="hero-subtitle">مصمم ويب Front-End | أحول الأفكار إلى تجارب رقمية مميزة</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">استكشف أعمالي <i class="fas fa-arrow-left"></i></a>
+                <a href="#contact" class="btn btn-outline">تواصل معي <i class="fas fa-comment"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>مهاراتي <span class="highlight">التقنية</span></h2>
+                <p>أدوات وتقنيات أستخدمها في تطوير واجهات المواقع</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>HTML5</h3>
+                    <p>بناء هيكل مواقع متكامل ودلالي</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 95%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h3>CSS3</h3>
+                    <p>تصاميم عصرية باستخدام Flexbox و Grid</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h3>JavaScript</h3>
+                    <p>إضافة تفاعلات وديناميكية للمواقع</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <h3>React.js</h3>
+                    <p>بناء تطبيقات ويب سريعة وقابلة للتطوير</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 80%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calculator-card">
+                <div class="calculator-contant">
+                    <h3><i class="fas fa-calculator"></i> حاسبة تكلفة المشروع</h3>
+                    <p> سعر الساعة: <strong>5 دولار</strong></p>
+                    <p> عدد الساعات:
+                        <input type="number" id="hours" value="0" min="0" step="1" placeholder="أدخل عدد الساعات">
+                    </p>
+                    <button class="btn btn-primary" onclick="calculateCost()">احسب التكلفة</button>
+                    <p> التكلفة الإجمالية:
+                        <input type="text" id="total" readonly value="0 دولار">
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>أحدث <span class="highlight">المشاريع</span></h2>
+                <p>أعمال قمت بتطويرها مؤخراً</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/3.jpg" alt="متجر إلكتروني">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">تفاصيل المشروع</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>متجر إلكتروني</h3>
+                        <p>تصميم وتطوير متجر إلكتروني متجاوب بالكامل</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/2.jpg" alt="تطبيق مهام">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">تفاصيل المشروع</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>تطبيق مهام</h3>
+                        <p>تطبيق تفاعلي لإدارة المهام اليومية</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/1.jpg" alt="موقع شخصي">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">تفاصيل المشروع</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>موقع شخصي</h3>
+                        <p>موقع شخصي لمصمم ويب مع تأثيرات حركية</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Animations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="counters-grid">
+                <div class="counter-card">
+                    <div class="counter-number">25+</div>
+                    <p>مشروع منفذ</p>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-number">15+</div>
+                    <p>عميل سعيد</p>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-number">5+</div>
+                    <p>سنوات خبرة</p>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-number">100%</div>
+                    <p>توصيات إيجابية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>ماذا يقولون <span class="highlight">عني</span></h2>
+                <p>آراء العملاء والشركاء</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                    <p>Albakkor من أفضل المطورين الذين عملت معهم. إتقان في العمل واحترافية عالية.</p>
+                    <div class="testimonial-author">
+                        <img src="img/عميل.jpg" alt="عميل">
+                        <div>
+                            <h4>أحمد خالد</h4>
+                            <small>مدير شركة تقنية</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                    <p>التعاون مع Albakkor كان ممتازاً. سلم في الوقت المحدد وجودة عمل رائعة.</p>
+                    <div class="testimonial-author">
+                        <img src="img/عميلة.jpg" alt="عميلة">
+                        <div>
+                            <h4>سارة محمد</h4>
+                            <small>مصممة منتجات</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                    <p>فهم احتياجاتي بشكل دقيق ونفذها بإبداع. أنصح بالعمل معه بشدة!</p>
+                    <div class="testimonial-author">
+                        <img src="img/عميل2.jpg" alt="عميل">
+                        <div>
+                            <h4>محمود علي</h4>
+                            <small>مستثمر رقمي</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>تواصل <span class="highlight">معي</span></h2>
+                <p>لنعمل معاً على مشروعك القادم</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>معلومات الاتصال</h3>
+                    <p>متاح للتواصل والتعاون في مشاريع جديدة</p>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>yalbkwr50@frontend.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>رقم الهاتف</h4>
+                            <p>+306986387315</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>الموقع</h4>
+                            <p>سوريا - إدلب</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="custName" placeholder="الاسم الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input dir="rtl" type="tel" id="phone" placeholder="رقم الهاتف">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="رسالتك..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="logo">Albakkor</h3>
+                    <p>مصمم ويب Front-End | أطور تجارب ويب حديثة وسريعة</p>
+                </div>
+
+                <div>
+                    <h4>روابط سريعة</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="#home" style="color: var(--light); text-decoration: none;">الرئيسية</a></li>
+                        <li><a href="#skills" style="color: var(--light); text-decoration: none;">المهارات</a></li>
+                        <li><a href="#projects" style="color: var(--light); text-decoration: none;">المشاريع</a></li>
+                        <li><a href="#contact" style="color: var(--light); text-decoration: none;">اتصل</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>تابعني</h4>
+                    <p>لا تفوت آخر أعمالي ومشاريعي</p>
+                    <div class="side-sociall">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة <span style="font-size: 20px;">A</span>lbakkor &copy; 2024.</p>
+                <p>صنع بـ <i class="fas fa-heart" style="color: red;"></i> في إدلب</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="welcomeBtn">
+        <i class="fas fa-smile-wink"></i>
+        <p>رحب بي</p>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
